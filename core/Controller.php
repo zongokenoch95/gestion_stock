@@ -4,9 +4,9 @@ class Controller {
 
     // Charger une vue
     protected function render($view, $data = []) {
-        extract($data);
-        require_once "app/views/{$view}.php";
-    }
+    extract($data);
+    require_once dirname(__DIR__) . "/app/views/{$view}.php";
+}
 
     // Rediriger vers une page
     protected function redirect($page) {
