@@ -52,7 +52,7 @@ class AuthController extends Controller {
 
 $controller = new AuthController();
 
-if (isset($_GET['action']) && $_GET['action'] === 'logout') {
+if (isset($_GET['page']) && $_GET['page'] === 'logout') {
     $controller->logout();
 } else {
     $controller->index();
